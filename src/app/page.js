@@ -151,10 +151,10 @@ const products = [
           </p>
 
           <div className="hero-buttons">
-            <a href="#products" className="btn btn-gold">
+            <a href="/product" className="btn btn-gold">
               Explore Products
             </a>
-            <a href="#contact" className="btn btn-outline">
+            <a href="/contact" className="btn btn-outline">
               Get a Free Quote
             </a>
           </div>

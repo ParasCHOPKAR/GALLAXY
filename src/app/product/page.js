@@ -273,14 +273,20 @@ export default function ProductsPage() {
     <>
       {/* HERO */}
       <section className="product-hero">
-        <div className="hero-left">
-          <h1>Premium Products</h1>
-          <p>Explore our luxury range of bathtubs, spa systems, steam units, pumps, and glass cubicles.</p>
-          <div className="hero-btns">
-            <a href="#products" className="hero-btn gold">Explore Now</a>
-            <a href="/contact" className="hero-btn outline">Get Quote</a>
-          </div>
-        </div>
+<div className="hero-left">
+  <h1>Premium Products</h1>
+  <p>Explore our luxury range of bathtubs, spa systems, steam units, pumps, and glass cubicles.</p>
+
+  <div className="hero-btns">
+    {/* Explore button → scrolls to products section */}
+<a href="/contact" className="hero-btn gold">Enquire Now</a>
+
+
+    {/* About Us button → links to About page */}
+    <a href="/about" className="hero-btn outline">About Us</a>
+  </div>
+</div>
+
 
         <div className="hero-right">
           <div className="hero-glass"><img src="/images/hero/pro_bath.jpg" alt="Products hero" /></div>

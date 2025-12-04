@@ -17,7 +17,7 @@ export default function GalaxyTurboClassic() {
 
   const product = {
     name: "Galaxy Turbo Classic",
-    img: "/all_products/turbo/Galaxy_Turbo_Classic.jpg",
+    img: "/all_products/Spa_Bathtubs/Galaxy_Turbo_Classic.jpg",
     sizes: ["1525 x 1525 x 640 mm"],
     material: "Acrylic Bath Tub Heavy Duty (PMMA)",
     color: "White",

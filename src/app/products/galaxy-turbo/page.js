@@ -17,7 +17,7 @@ export default function GalaxyTurbo() {
 
   const product = {
     name: "Galaxy Turbo",
-    img: "/all_products/turbo/Galaxy_Turbo.jpg",
+    img: "/all_products/Spa_Bathtubs/Galaxy_Turbo.jpg",
     sizes: ["1350 x 1350 x 560 mm"],
     material: "Acrylic (PMMA)",
     color: "White",
